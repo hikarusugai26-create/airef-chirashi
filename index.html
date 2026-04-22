@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIREF GROUP 空調プランチラシ</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #e8e8e8;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+/* A4: 210mm × 297mm → 794px × 1123px */
+.flyer {
+  width: 794px;
+  min-height: 1123px;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+}
+
+/* ============ HEADER ============ */
+.header {
+  background: #1a3a5c;
+  padding: 16px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  background: #C9A84C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.logo-text {
+  color: white;
+}
+
+.logo-text .company-en {
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #C9A84C;
+}
+
+.logo-text .company-ja {
+  font-size: 10px;
+  color: rgba(255,255,255,0.85);
+  margin-top: 1px;
+}
+
+.tagline-area {
+  text-align: right;
+}
+
+.tagline-small {
+  font-size: 9px;
+  color: rgba(255,255,255,0.7);
+}
+
+.tagline-main {
+  font-size: 13px;
+  font-weight: 700;
+  color: #C9A84C;
+  letter-spacing: 1px;
+}
+
+/* ============ HERO ============ */
+.hero {
+  background: linear-gradient(135deg, #1a3a5c 0%, #2d5a8e 60%, #1a3a5c 100%);
+  padding: 36px 40px 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 300px;
+  height: 300px;
+  background: rgba(201,168,76,0.08);
+  border-radius: 50%;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  left: -40px;
+  width: 200px;
+  height: 200px;
+  background: rgba(201,168,76,0.06);
+  border-radius: 50%;
+}
+
+.hero-label {
+  display: inline-block;
+  background: #C9A84C;
+  color: #1a3a5c;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 2px;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.hero-catch {
+  color: white;
+  margin-bottom: 8px;
+}
+
+.hero-catch .line1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 4px;
+}
+
+.hero-catch .line1 span {
+  color: #C9A84C;
+  font-weight: 900;
+}
+
+.hero-catch .line2 {
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+}
+
+.hero-catch .line2 em {
+  color: #C9A84C;
+  font-style: normal;
+}
+
+.hero-sub {
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+  margin-top: 12px;
+  font-weight: 500;
+  padding-left: 12px;
+  border-left: 3px solid #C9A84C;
+}
+
+/* ============ BADGE STRIP (実績) ============ */
+.badge-strip {
+  background: #fff8e8;
+  border-top: 3px solid #C9A84C;
+  border-bottom: 3px solid #C9A84C;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 0;
+}
+
+.badge-item {
+  flex: 1;
+  text-align: center;
+  padding: 16px 10px 14px;
+  position: relative;
+}
+
+.badge-item + .badge-item {
+  border-left: 1px solid #d4c090;
+}
+
+.badge-crown {
+  font-size: 22px;
+  color: #C9A84C;
+  margin-bottom: 4px;
+}
+
+.badge-label {
+  font-size: 9.5px;
+  color: #5a4010;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.badge-number {
+  font-size: 38px;
+  font-weight: 900;
+  color: #C9A84C;
+  line-height: 1;
+}
+
+.badge-number .badge-unit {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.badge-number .badge-prefix {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.badge-note {
+  font-size: 8px;
+  color: #8a7040;
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+/* ============ SECTION: 6年間サポート ============ */
+.support-section {
+  padding: 28px 36px 24px;
+  background: #fff;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.section-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #C9A84C;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 900;
+  color: #1a3a5c;
+  line-height: 1.3;
+}
+
+.section-title span {
+  color: #C9A84C;
+}
+
+.section-desc {
+  font-size: 12px;
+  color: #555;
+  margin-top: 6px;
+}
+
+/* ============ PLAN CARDS ============ */
+.plan-cards {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.plan-card {
+  flex: 1;
+  border: 2px solid #1a3a5c;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+.plan-card-header {
+  background: #1a3a5c;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.plan-number {
+  width: 28px;
+  height: 28px;
+  background: #C9A84C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 900;
+  color: #1a3a5c;
+  flex-shrink: 0;
+}
+
+.plan-title-wrap {
+  flex: 1;
+}
+
+.plan-title {
+  font-size: 13px;
+  font-weight: 900;
+  color: white;
+  line-height: 1.2;
+}
+
+.plan-badge {
+  font-size: 9px;
+  background: #C9A84C;
+  color: #1a3a5c;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 2px;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.plan-card-body {
+  padding: 12px 14px;
+  background: #f8fafc;
+}
+
+.plan-icon {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.plan-desc {
+  font-size: 11.5px;
+  color: #333;
+  line-height: 1.7;
+}
+
+.plan-note {
+  font-size: 9.5px;
+  color: #777;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #ddd;
+}
+
+/* ============ DIVIDER ============ */
+.divider {
+  height: 6px;
+  background: linear-gradient(90deg, #1a3a5c, #C9A84C, #1a3a5c);
+  margin: 0 36px;
+}
+
+/* ============ MERIT SECTION ============ */
+.merit-section {
+  padding: 22px 36px 20px;
+  background: #f3f7fb;
+}
+
+.merit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.merit-item {
+  background: white;
+  border-radius: 6px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border-left: 4px solid #1a3a5c;
+}
+
+.merit-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.merit-content {}
+.merit-title {
+  font-size: 12px;
+  font-weight: 900;
+  color: #1a3a5c;
+  margin-bottom: 3px;
+}
+
+.merit-body {
+  font-size: 10.5px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ============ CTA STRIP ============ */
+.cta-strip {
+  background: #1a3a5c;
+  margin: 20px 36px;
+  border-radius: 8px;
+  padding: 16px 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-strip::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(255,255,255,0.02) 10px,
+    rgba(255,255,255,0.02) 20px
+  );
+}
+
+.cta-text {
+  color: white;
+  font-size: 12px;
+  margin-bottom: 4px;
+  position: relative;
+}
+
+.cta-main {
+  color: #C9A84C;
+  font-size: 18px;
+  font-weight: 900;
+  position: relative;
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  background: #1a3a5c;
+  padding: 20px 28px 18px;
+  margin-top: auto;
+}
+
+.footer-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  margin-bottom: 14px;
+}
+
+.footer-logo-icon {
+  width: 40px;
+  height: 40px;
+  background: #C9A84C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.footer-logo-text .en {
+  font-size: 15px;
+  font-weight: 900;
+  color: #C9A84C;
+  letter-spacing: 1px;
+}
+
+.footer-logo-text .ja {
+  font-size: 10px;
+  color: rgba(255,255,255,0.8);
+}
+
+.footer-logo-text .tagline {
+  font-size: 9px;
+  color: rgba(201,168,76,0.8);
+}
+
+.offices-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+}
+
+.office-item {
+  color: white;
+}
+
+.office-name {
+  font-size: 9px;
+  font-weight: 700;
+  color: #C9A84C;
+  margin-bottom: 2px;
+}
+
+.office-address {
+  font-size: 8.5px;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.5;
+}
+</style>
+</head>
+<body>
+<div class="flyer">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo-area">
+      <div class="logo-icon">🌬️</div>
+      <div class="logo-text">
+        <div class="company-en">AIREF GROUP</div>
+        <div class="company-ja">株式会社 中部エアークリーナー</div>
+      </div>
+    </div>
+    <div class="tagline-area">
+      <div class="tagline-small">空調で</div>
+      <div class="tagline-main">ひとつ上の空気</div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-label">ドラッグストア専用</div>
+    <div class="hero-catch">
+      <div class="line1"><span>電気代</span>もクレームも減らす</div>
+      <div class="line2">６年間<em>まるごと</em>安心<br>空調プラン</div>
+    </div>
+    <div class="hero-sub">施工後６年間の特典サービスで、省エネと快適な店舗環境を継続サポート</div>
+  </div>
+
+  <!-- BADGE STRIP (実績) -->
+  <div class="badge-strip">
+    <div class="badge-item">
+      <div class="badge-crown">👑</div>
+      <div class="badge-label">ダイキン100周年<br>販売コンテスト</div>
+      <div class="badge-number"><span class="badge-prefix">全国</span>3<span class="badge-unit">位</span></div>
+    </div>
+    <div class="badge-item">
+      <div class="badge-crown">👑</div>
+      <div class="badge-label">愛知県三河地区<br>業界売上</div>
+      <div class="badge-number"><span class="badge-prefix">No.</span>1</div>
+      <div class="badge-note">※帝国データバンク愛知県三河地区<br>2026年4月資料</div>
+    </div>
+    <div class="badge-item">
+      <div class="badge-crown">🏆</div>
+      <div class="badge-label">エアコン・換気設備<br>入替の補助金採択率</div>
+      <div class="badge-number">97.3<span class="badge-unit">%</span></div>
+      <div class="badge-note">※2026年4月現在</div>
+    </div>
+  </div>
+
+  <!-- 6年間サポート -->
+  <div class="support-section">
+    <div class="section-header">
+      <div class="section-eyebrow">6-YEAR SUPPORT PLAN</div>
+      <div class="section-title">空調ご購入後、<span>６年間</span>の特典サービス</div>
+      <div class="section-desc">弊社では、空調ご購入のお客様に向けて、施工後６年間の特典サービスをご用意しています。</div>
+    </div>
+    <div class="plan-cards">
+      <div class="plan-card">
+        <div class="plan-card-header">
+          <div class="plan-number">①</div>
+          <div class="plan-title-wrap">
+            <div class="plan-title">年１回のプロ点検</div>
+          </div>
+          <div class="plan-badge">無償</div>
+        </div>
+        <div class="plan-card-body">
+          <div class="plan-icon">🔧</div>
+          <div class="plan-desc">専門スタッフが定期的に点検し、安心・快適な運転をサポートします。突然の故障リスクを事前に防ぎます。</div>
+        </div>
+      </div>
+      <div class="plan-card">
+        <div class="plan-card-header">
+          <div class="plan-number">②</div>
+          <div class="plan-title-wrap">
+            <div class="plan-title">遠隔操作サービス</div>
+          </div>
+          <div class="plan-badge">無償</div>
+        </div>
+        <div class="plan-card-body">
+          <div class="plan-icon">📡</div>
+          <div class="plan-desc">通信による空調状態のモニタリングで異常やエラーを即時検知。店舗の空調を常時見守ります。</div>
+          <div class="plan-note">※24時間365日の緊急対応は別途契約となります</div>
+        </div>
+      </div>
+      <div class="plan-card">
+        <div class="plan-card-header">
+          <div class="plan-number">③</div>
+          <div class="plan-title-wrap">
+            <div class="plan-title">省エネ運転アドバイス</div>
+          </div>
+        </div>
+        <div class="plan-card-body">
+          <div class="plan-icon">💡</div>
+          <div class="plan-desc">年１回、お客様の使用環境に合わせた省エネ運転方法をプロがレクチャー。電気代削減を継続的にサポートします。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DIVIDER -->
+  <div class="divider"></div>
+
+  <!-- MERIT -->
+  <div class="merit-section">
+    <div class="section-header">
+      <div class="section-eyebrow">WHY CHOOSE US</div>
+      <div class="section-title">ドラッグストアに選ばれる理由</div>
+    </div>
+    <div class="merit-grid">
+      <div class="merit-item">
+        <div class="merit-icon">💴</div>
+        <div class="merit-content">
+          <div class="merit-title">電気代を確実に削減</div>
+          <div class="merit-body">省エネ運転アドバイスと遠隔モニタリングで、無駄な電力消費をカット。店舗の光熱費を継続的に抑えます。</div>
+        </div>
+      </div>
+      <div class="merit-item">
+        <div class="merit-icon">😊</div>
+        <div class="merit-content">
+          <div class="merit-title">クレームゼロの快適な店内</div>
+          <div class="merit-body">定期点検と異常の早期検知で、急な故障や温度ムラによるお客様・スタッフのクレームを未然に防ぎます。</div>
+        </div>
+      </div>
+      <div class="merit-item">
+        <div class="merit-icon">🏭</div>
+        <div class="merit-content">
+          <div class="merit-title">地域No.1の実績と信頼</div>
+          <div class="merit-body">愛知県三河地区業界売上No.1。ダイキン販売コンテスト全国3位の技術力で、安心の施工をお約束します。</div>
+        </div>
+      </div>
+      <div class="merit-item">
+        <div class="merit-icon">🎯</div>
+        <div class="merit-content">
+          <div class="merit-title">補助金採択率97.3%</div>
+          <div class="merit-body">エアコン・換気設備入替の補助金申請を強力サポート。初期費用の大幅な削減が可能です。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-strip">
+    <div class="cta-text">まずはお気軽にご相談ください</div>
+    <div class="cta-main">📞 無料相談・お見積りはこちら</div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-logo-row">
+      <div class="footer-logo-icon">🌬️</div>
+      <div class="footer-logo-text">
+        <div class="en">AIREF GROUP</div>
+        <div class="ja">株式会社 中部エアークリーナー</div>
+        <div class="tagline">空調で「ひとつ上の空気」をお届けします</div>
+      </div>
+    </div>
+    <div class="offices-grid">
+      <div class="office-item">
+        <div class="office-name">🏢 本社</div>
+        <div class="office-address">
+          〒444-0524 愛知県西尾市吉良町荻原座甲48<br>
+          TEL. 0563-35-3666　FAX. 0563-35-3660
+        </div>
+      </div>
+      <div class="office-item">
+        <div class="office-name">🏢 名古屋支店</div>
+        <div class="office-address">
+          〒465-0002 愛知県名古屋市名東区引山4丁目623-2<br>
+          TEL. 052-771-1106　FAX. 052-771-1126
+        </div>
+      </div>
+      <div class="office-item">
+        <div class="office-name">🏢 浜松営業所</div>
+        <div class="office-address">
+          〒431-0201 静岡県浜松市中央区篠原町935-7<br>
+          TEL. 053-445-3326　FAX. 053-445-3376
+        </div>
+      </div>
+      <div class="office-item">
+        <div class="office-name">🏢 名古屋南テクニカルセンター</div>
+        <div class="office-address">
+          〒457-0863 愛知県名古屋市南区豊2-33-1<br>
+          TEL. 052-691-7536　FAX. 052-691-7930
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
